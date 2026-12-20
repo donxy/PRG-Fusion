@@ -1,0 +1,7 @@
+{
+  "dataset": "DroneVehicle",
+  "epochs": 6,
+  "seed": 0,
+  "gate_type": "ood_only",
+  "dfl": 0.0
+}

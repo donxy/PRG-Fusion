@@ -1,0 +1,7 @@
+path: LLVIP
+train: images/train
+val: images/val
+nc: 1
+ch: 6
+names:
+  0: person

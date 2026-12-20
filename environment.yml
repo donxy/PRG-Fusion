@@ -1,0 +1,12 @@
+name: prg-fusion
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8.20
+  - pip
+  - setuptools<81
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu118
+      - torch==2.4.1+cu118
+      - torchvision==0.19.1+cu118
+      - -r requirements.txt

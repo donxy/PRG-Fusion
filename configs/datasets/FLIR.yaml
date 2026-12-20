@@ -1,0 +1,9 @@
+path: FLIR
+train: images/train
+val: images/val
+nc: 3
+ch: 6
+names:
+  0: car
+  1: person
+  2: bicycle

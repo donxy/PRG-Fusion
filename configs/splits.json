@@ -1,0 +1,35 @@
+{
+  "DroneVehicle": {
+    "directory": "DroneVehicle_train_val",
+    "train": {
+      "pairs": 17990,
+      "filenames_sha256": "5997f102684f392c0ea2d4c89e94aa0aa72e6e3479af4b6f5b30753f6c280eb6"
+    },
+    "val": {
+      "pairs": 1469,
+      "filenames_sha256": "d691ba126b2d1567be3230b79e00b93a998700c4c4c62ab2a0c6447b0e3d5c3e"
+    }
+  },
+  "FLIR": {
+    "directory": "FLIR",
+    "train": {
+      "pairs": 4129,
+      "filenames_sha256": "850ec02f3a566bbfc7d60e7b9df76f7affc57c0970e4e4ef6a3ae609af5d6234"
+    },
+    "val": {
+      "pairs": 1013,
+      "filenames_sha256": "0b1b15507f8d4bbd99c067b4a8db7d454a7ea75ff759c16dbb7f0229ddf8954b"
+    }
+  },
+  "LLVIP": {
+    "directory": "LLVIP",
+    "train": {
+      "pairs": 12025,
+      "filenames_sha256": "4272fc91b16b5b6f8ea55a54514e4e282c84c21e65b47039946c7e79b7586bfc"
+    },
+    "val": {
+      "pairs": 3463,
+      "filenames_sha256": "b21c2b4eba0803dc406a8ca3ae3c959f67e1a3d747facad8d7dd1cdc116d58c8"
+    }
+  }
+}

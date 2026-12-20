@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite PRG-Fusion if you use this implementation."
+type: software
+title: "PRG-Fusion: Efficient Adaptation for Fault-Tolerant RGB–Thermal Object Detection in Aerial Remote Sensing"
+authors:
+  - family-names: Dong
+    given-names: Xiaoyu
+    orcid: https://orcid.org/0009-0004-4031-1476
+  - family-names: Kong
+    given-names: Bin
+    orcid: https://orcid.org/0000-0002-7678-3123
+  - family-names: Yu
+    given-names: Weiwei
+    orcid: https://orcid.org/0000-0002-0911-9038
+  - family-names: Zhang
+    given-names: Wei
+    orcid: https://orcid.org/0009-0004-7204-021X
+  - family-names: Xu
+    given-names: Xiao
+    orcid: https://orcid.org/0009-0007-5824-1121
+repository-code: https://github.com/donxy/PRG-Fusion

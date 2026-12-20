@@ -1,0 +1,6 @@
+{
+  "dataset": "LLVIP",
+  "epochs": 12,
+  "seed": 0,
+  "gate_type": "ood_only"
+}

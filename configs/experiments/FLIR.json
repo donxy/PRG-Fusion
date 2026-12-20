@@ -1,0 +1,6 @@
+{
+  "dataset": "FLIR",
+  "epochs": 20,
+  "seed": 0,
+  "gate_type": "ood_only"
+}

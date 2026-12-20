@@ -1,0 +1,11 @@
+path: DroneVehicle_train_val
+train: images/train
+val: images/val
+nc: 5
+ch: 6
+names:
+  0: car
+  1: truck
+  2: feright_car
+  3: bus
+  4: van
