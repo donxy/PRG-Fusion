@@ -1,8 +1,6 @@
 # PRG-Fusion
 **Efficient Adaptation for Fault-Tolerant RGB–Thermal Object Detection in Aerial Remote Sensing**
 
-Xiaoyu Dong · Bin Kong · Weiwei Yu · Wei Zhang · Xiao Xu
-
 [Quick start](#quick-start) · [Results](#results) · [Model zoo](#model-zoo) · [Reproduction guide](docs/reproduction.md) · [Citation](CITATION.cff)
 
 What happens when one sensor fails in flight? On DroneVehicle, infrared blackout lowers the frozen detector’s oriented-box AP to **20.65**. PRG-Fusion restores it to **44.60** by training **260,214 parameters** at the fusion sites. Clean AP changes from 70.79 to 70.12.
@@ -82,4 +80,4 @@ Each compact file is approximately 1.03 MiB. See [file checksums](results/SHA256
 
 ## Citation and acknowledgements
 
-See [CITATION.cff](CITATION.cff) for authorship and [NOTICE.md](NOTICE.md) for attribution. This work builds on [M²D-LIF](https://github.com/Zhao-Tian-yi/M2D-LIF) and its Ultralytics fork.
+See [CITATION.cff](CITATION.cff) for citation details and [NOTICE.md](NOTICE.md) for attribution. This work builds on [M²D-LIF](https://github.com/Zhao-Tian-yi/M2D-LIF) and its Ultralytics fork.
